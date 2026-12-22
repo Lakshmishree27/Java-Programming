@@ -1,0 +1,9 @@
+for num in range (0,20):
+    if num % 2 ==0 and num% 3 == 0:
+        print ("fb")
+    elif num % 2 == 0:
+        print("f") 
+    elif num % 3 == 0:
+            print("b")
+    else:
+         print(num)
